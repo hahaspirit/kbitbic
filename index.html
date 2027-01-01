@@ -194,9 +194,15 @@
   /* ===== FAQ ===== */
   .faq{background:var(--mist)}
   .faq-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
-  .faq-photo{position:relative}
-  .faq-photo .photo{aspect-ratio:4/5;border-radius:48% 52% 44% 56% / 42% 44% 56% 58%}
-  .faq-photo .outline{position:absolute;inset:-18px -18px 30px -18px;border:2px solid var(--sun);border-radius:52% 48% 50% 50% / 46% 50% 50% 54%;pointer-events:none}
+  .prestasi{background:var(--ink);color:#C9D0E0;border-radius:32px;padding:40px}
+  .prestasi .eyebrow{color:var(--sun)}
+  .prestasi h3{color:#fff;font-size:1.4rem;margin:6px 0 22px}
+  .prestasi ol{list-style:none;display:grid;gap:14px}
+  .prestasi li{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.06);border-radius:20px;padding:14px 16px}
+  .prestasi .star{flex:none;width:40px;height:40px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center}
+  .prestasi .star .ico{width:20px;height:20px}
+  .prestasi li b{display:block;color:var(--sun);font-size:.82rem;letter-spacing:.02em}
+  .prestasi li span:last-child{color:#fff;font-size:.98rem}
   .acc{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:28px}
   .container>*,.acc-item,.acc-q{min-width:0}
   .acc-item{background:#fff;border-radius:16px;border:1.5px solid transparent;transition:border-color .2s}
@@ -341,17 +347,11 @@
 
   /* ===== PROGRAM PENDUKUNG ===== */
   .prog-extra{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
-  .px.wide{grid-column:1/-1;display:grid;grid-template-columns:.8fr 2fr;gap:28px;align-items:center}
-  .px-head p{font-size:.88rem;margin:0}
   .px{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px}
   .px h3{font-size:1.15rem;margin-bottom:4px}
   .px > p{font-size:.88rem;margin-bottom:16px}
   .chips{display:flex;flex-wrap:wrap;gap:8px}
   .chips span{background:var(--cream);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:.82rem;font-weight:600}
-  .week{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
-  .week div{display:flex;flex-direction:column;gap:2px;background:var(--mint);border-radius:18px;padding:14px 16px;color:var(--ink)}
-  .week small{font-size:.75rem;font-weight:600;color:var(--green-dark);text-transform:uppercase;letter-spacing:.05em}
-  .week b{font-weight:700;font-size:1rem}
   .jumat-note{max-width:760px;margin:36px auto 0;text-align:center;background:#fff;border-radius:20px;padding:14px 20px;font-size:.92rem;color:var(--ink)}
 
   /* ===== JADWAL SPMB ===== */
@@ -365,8 +365,8 @@
   .tl b{display:block;color:var(--ink);font-size:.98rem}
   .tl span{font-size:.88rem}
   .tl .date{display:inline-block;background:#fff;border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:700;color:var(--green-dark);margin-bottom:4px}
-  @media (max-width:1080px){.sambutan-grid{grid-template-columns:1fr}.px.wide{grid-template-columns:1fr;gap:16px}}
-  @media (max-width:760px){.prog-extra{grid-template-columns:1fr}.week{grid-template-columns:1fr 1fr}.week div:last-child{grid-column:1/-1}.quote-card,.misi,.timeline{padding:24px}}
+  @media (max-width:1080px){.sambutan-grid{grid-template-columns:1fr}}
+  @media (max-width:760px){.prog-extra{grid-template-columns:1fr}.quote-card,.misi,.timeline{padding:24px}}
 
   /* ===== FOOTER ===== */
   footer{background:var(--ink);color:#B9C1D4;position:relative;padding:96px 0 0;margin-top:70px}
@@ -407,13 +407,12 @@
     .prog{grid-template-columns:1fr}
     .prog .photo{min-height:220px}
     .prog-body{padding:4px 8px 10px}
-    .faq-photo{max-width:340px;margin:0 auto}
   }
   @media (max-width:540px){
     .section{padding:80px 0}
     .feat-grid,.points,.day-grid,.testi-grid,.guru-grid,.grid2,.foot,.opts{grid-template-columns:1fr}
     .feat{aspect-ratio:auto;padding:34px 28px;border-radius:44% 56% 48% 52% / 22% 24% 26% 28%}
-    .faq-photo .outline{inset:-10px -8px 24px -8px}
+    .prestasi{padding:24px}
     .about-panel{padding:28px;border-radius:32px}
     .about-art{margin-bottom:-28px}
     .form-card{padding:24px}
@@ -443,6 +442,7 @@
   <symbol id="s-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
   <symbol id="s-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z"/></symbol>
   <symbol id="s-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></symbol>
+  <symbol id="s-th" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16.6 11.3c-.6-3-2.6-4.3-4.9-4.3-3 0-5 2.3-5 5.3 0 3.3 2.1 5.7 5.3 5.7 2.6 0 4.6-1.4 4.6-3.7 0-2.2-1.9-3.3-4.2-3.1-1.7.1-2.9 1-2.9 2.3 0 1.2 1 1.9 2.3 1.8 2.5-.2 3.3-2.6 3.1-5.6M19.4 7.7C18 4.9 15.4 3 12.1 3 6.9 3 3.5 6.9 3.5 12s3.4 9 8.6 9c3.4 0 5.9-1.5 7.2-4.2"/></symbol>
   <symbol id="s-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3h-3.1v12.2a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.4a5.9 5.9 0 1 0 5 5.8V9.1a7.6 7.6 0 0 0 4.4 1.4V7.4a4.4 4.4 0 0 1-4.4-4.4z"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.3a8.3 8.3 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.3 8.3 0 1 1 12 20.3z"/></symbol>
   <symbol id="s-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.3a8.3 8.3 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.3 8.3 0 1 1 12 20.3z"/></symbol>
@@ -476,7 +476,7 @@
     <div>
       <span class="eyebrow">SPMB Tahun Ajaran 2027/2028 dibuka</span>
       <h1>Tumbuh cerdas, berkarakter <em>emas</em></h1>
-      <p class="lead">Kelompok bermain untuk anak usia 2–4 tahun, bagian dari Bina Insan Cendekia, Sekolah Islam Terpadu pertama di Kota Pasuruan. Di sini nilai Islam tidak sekadar diajarkan, tetapi dihidupkan lewat pengalaman sehari-hari.</p>
+      <p class="lead">KBIT Bina Insan Cendekia merupakan Kelompok Bermain untuk anak usia 2–4 tahun, bagian dari Bina Insan Cendekia, Sekolah Islam Terpadu pertama di Kota Pasuruan. Kami menghadirkan pengalaman belajar melalui bermain, interaksi, dan pembiasaan sehari-hari. Nilai-nilai Islam dikenalkan melalui keteladanan dan pembiasaan adab, dengan memperhatikan keunikan serta tahap perkembangan setiap anak.</p>
       <div class="hero-ctas">
         <a href="daftar.html" class="btn btn-primary">Daftar Siswa Baru <svg class="ico"><use href="#i-arrow"/></svg></a>
         <a href="#" class="btn btn-dark js-wa-visit">Jadwalkan Kunjungan</a>
@@ -499,10 +499,10 @@
 <!-- ============ KEUNGGULAN ============ -->
 <section class="features">
   <div class="container feat-grid">
-    <div class="feat" style="background:var(--mint)"><div class="circle"><svg class="ico"><use href="#i-book"/></svg></div><h3>Pondasi Keimanan</h3><p>Doa, salat Duha, zikir, dan adab harian sebagai bagian alami hidup anak.</p></div>
-    <div class="feat" style="background:var(--butter)"><div class="circle"><svg class="ico"><use href="#i-heart"/></svg></div><h3>Adab &amp; Karakter</h3><p>Jujur, bertanggung jawab, empati, dan mandiri lewat berbagi dan antre.</p></div>
-    <div class="feat" style="background:var(--sky)"><div class="circle"><svg class="ico"><use href="#i-shield"/></svg></div><h3>Pembelajaran Bermakna</h3><p>Ayat Al-Qur'an dihubungkan dengan eksplorasi alam dan sains sederhana.</p></div>
-    <div class="feat" style="background:var(--cream)"><div class="circle"><svg class="ico"><use href="#i-blocks"/></svg></div><h3>Sinergi Rumah &amp; Sekolah</h3><p>Membaca bersama, ibadah, dan kemandirian berlanjut di rumah.</p></div>
+    <div class="feat" style="background:var(--mint)"><div class="circle"><svg class="ico"><use href="#i-book"/></svg></div><h3>Pondasi Keimanan</h3><p>Mendekatkan anak pada nilai-nilai Islam melalui keseharian yang penuh makna.</p></div>
+    <div class="feat" style="background:var(--butter)"><div class="circle"><svg class="ico"><use href="#i-heart"/></svg></div><h3>Adab &amp; Karakter</h3><p>Belajar menghargai diri sendiri, memahami orang lain, dan bertumbuh dalam kebersamaan.</p></div>
+    <div class="feat" style="background:var(--sky)"><div class="circle"><svg class="ico"><use href="#i-shield"/></svg></div><h3>Pembelajaran Terpadu</h3><p>Nilai-nilai Islam terhubung dengan pengalaman anak dalam mengenal diri, lingkungan, dan alam sekitar melalui kegiatan bermain dan eksplorasi.</p></div>
+    <div class="feat" style="background:var(--cream)"><div class="circle"><svg class="ico"><use href="#i-blocks"/></svg></div><h3>Sinergi Rumah &amp; Sekolah</h3><p>Keselarasan pembiasaan baik di sekolah dan di rumah melalui keterlibatan orang tua dalam mendampingi tumbuh kembang anak.</p></div>
   </div>
 </section>
 
@@ -518,12 +518,12 @@
       <div>
         <span class="eyebrow">Tentang kami</span>
         <h2 class="h2">Terdepan dalam pendidikan terpadu</h2>
-        <p style="margin-top:16px">Bina Insan Cendekia adalah Sekolah Islam Terpadu pertama di Kota Pasuruan, berdiri sejak tahun 2000 dan bernaung di bawah Jaringan Sekolah Islam Terpadu (JSIT) Nasional. Kami menghadirkan pendidikan yang mengikuti perkembangan zaman sambil membumikan nilai Islam sebagai karakter yang tak terpisahkan.</p>
+        <p style="margin-top:16px">PAUD Bina Insan Cendekia adalah PAUD Islam Terpadu pertama di Kota Pasuruan, berdiri sejak tahun 2000 dan bernaung resmi di bawah Jaringan Sekolah Islam Terpadu (JSIT) Nasional. Kami menghadirkan pendidikan yang mengikuti perkembangan zaman dengan membumikan nilai Islam sebagai karakter yang tak terpisahkan.</p>
         <div class="points">
-          <div class="point"><span class="tick"><svg class="ico"><use href="#i-check"/></svg></span>Terakreditasi A dan anggota JSIT Nasional</div>
-          <div class="point"><span class="tick"><svg class="ico"><use href="#i-check"/></svg></span>Pendekatan Introflex Terpadu &amp; deep learning</div>
-          <div class="point"><span class="tick"><svg class="ico"><use href="#i-check"/></svg></span>Bunda pengajar profesional dan terlatih</div>
-          <div class="point"><span class="tick"><svg class="ico"><use href="#i-check"/></svg></span>Berlanjut ke TK dan SD dengan sistem mutu serupa</div>
+          <div class="point"><span class="tick"><svg class="ico"><use href="#i-check"/></svg></span>Status terakreditasi A</div>
+          <div class="point"><span class="tick"><svg class="ico"><use href="#i-check"/></svg></span>Bunda pengajar yang profesional dan terlatih</div>
+          <div class="point"><span class="tick"><svg class="ico"><use href="#i-check"/></svg></span>Pendekatan Terpadu &amp; deep learning</div>
+          <div class="point"><span class="tick"><svg class="ico"><use href="#i-check"/></svg></span>Memiliki TK dan SD dengan sistem mutu serupa</div>
         </div>
         <div class="about-foot">
           <a href="#program" class="btn btn-primary">Lihat Program <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -566,7 +566,7 @@
     <div class="head-center">
       <span class="eyebrow">Program</span>
       <h2 class="h2">Dua kelas, sesuai tahap usia anak</h2>
-      <p>Anak ditempatkan sesuai usia per 1 Juli 2027. Keduanya memakai program unit: sentra BCCT, project based learning, read aloud, dan jurnal harian.</p>
+      <p>Anak ditempatkan sesuai usia per 1 Juli 2027. Pembelajaran melalui kegiatan bermain sentra dan project based learning.</p>
     </div>
     <div class="prog-grid">
       <article class="prog">
@@ -574,11 +574,11 @@
         <div class="prog-body">
           <span class="age" style="background:var(--mint);color:var(--green-dark)">Usia 2–3 tahun</span>
           <h3>Kelas Junior</h3>
-          <p>Masa pengenalan: anak belajar berpisah dengan nyaman, bersosialisasi, dan mengenal doa sehari-hari lewat lagu dan cerita.</p>
+          <p>Masa awal anak mengenal lingkungan sekolah, membangun rasa nyaman, menjalin interaksi dengan teman dan guru, serta mulai mengenal rutinitas sekolah.</p>
           <ul>
             <li><svg class="ico"><use href="#i-cal"/></svg>Senin – Jumat</li>
             <li><svg class="ico"><use href="#i-clock"/></svg>Senin–Kamis 07.00–10.45 · Jumat 07.30–09.30</li>
-            <li><svg class="ico"><use href="#i-users"/></svg>Fokus adaptasi, sosialisasi, dan doa harian</li>
+            <li><svg class="ico"><use href="#i-users"/></svg>Fokus: kenyamanan, kedekatan dengan guru, sosialisasi, dan pengenalan kebiasaan baik</li>
           </ul>
           <a href="daftar.html" class="btn btn-ghost">Daftar Kelas Junior</a>
         </div>
@@ -588,36 +588,26 @@
         <div class="prog-body">
           <span class="age" style="background:var(--butter);color:#7A5800">Usia 3–4 tahun</span>
           <h3>Kelas Senior</h3>
-          <p>Masa kemandirian: anak mulai mengenal huruf hijaiyah, pra-membaca, berhitung sederhana, dan menghafal surat pendek.</p>
+          <p>Masa tumbuh dan eksplorasi: anak mendapatkan kesempatan untuk mengembangkan kemandirian, kemampuan berbahasa, motorik, dan sosial melalui bermain, eksplorasi, serta pengenalan nilai-nilai Islam dalam keseharian.</p>
           <ul>
             <li><svg class="ico"><use href="#i-cal"/></svg>Senin – Jumat</li>
             <li><svg class="ico"><use href="#i-clock"/></svg>Senin–Kamis 07.00–10.45 · Jumat 07.30–09.30</li>
-            <li><svg class="ico"><use href="#i-users"/></svg>Fokus kemandirian, literasi, dan hafalan</li>
+            <li><svg class="ico"><use href="#i-users"/></svg>Fokus: kemandirian, komunikasi, eksplorasi, dan pembiasaan Islami</li>
           </ul>
           <a href="daftar.html" class="btn btn-ghost">Daftar Kelas Senior</a>
         </div>
       </article>
     </div>
     <div class="prog-extra">
-      <div class="px wide">
-        <div class="px-head"><h3>Program berakar</h3><p>Setiap hari punya tema, supaya belajar terasa dekat dan berulang.</p></div>
-        <div class="week">
-          <div><small>Senin</small><b>Eksplorasi</b></div>
-          <div><small>Selasa</small><b>Prasiaga</b></div>
-          <div><small>Rabu</small><b>Budaya</b></div>
-          <div><small>Kamis</small><b>Literasi</b></div>
-          <div><small>Jumat</small><b>Mulia</b></div>
-        </div>
-      </div>
       <div class="px">
         <h3>Program unggulan</h3>
         <p>Kegiatan khas yang menguatkan iman, karakter, dan kepercayaan diri anak.</p>
-        <div class="chips"><span>Pembiasaan ibadah</span><span>Tahfidz Qur'an &amp; hadits</span><span>Prawafa</span><span>Persari</span><span>Pekan olahraga</span><span>Litara</span><span>Gebyar Bintang</span><span>Outbound &amp; field trip</span></div>
+        <div class="chips"><span>Pembiasaan ibadah</span><span>Tahfidz Qur'an &amp; hadits</span><span>Mengaji Prawafa</span><span>Prasiaga</span><span>Rabu Budaya</span><span>Pekan olahraga</span><span>Litara</span><span>Gebyar Bintang</span><span>Outbound &amp; field trip</span></div>
       </div>
       <div class="px">
         <h3>Parenting</h3>
-        <p>Sekolah dan keluarga bergerak bersama lewat program ABCD (Ayah Bunda Cinta Dakwah).</p>
-        <div class="chips"><span>Kelas orang tua</span><span>Orientasi wali murid</span><span>Paguyuban kelas</span><span>Orang tua mengajar</span><span>Tamasha</span><span>Cooking class</span><span>Safari ABCD</span><span>Ta'lim Mama</span><span>With Papa</span></div>
+        <p>Sekolah dan orang tua bersinergi dengan berbagai program kolaborasi.</p>
+        <div class="chips"><span>Kelas orang tua</span><span>Paguyuban kelas</span><span>Orientasi wali murid</span><span>Orang tua mengajar</span></div>
       </div>
     </div>
   </div>
@@ -636,11 +626,11 @@
       <div class="day"><div class="ring"><div class="photo"><img src="assets/foto/kbit/harian-salam.jpg" alt=""></div><span class="time">07.00</span></div><h3>Penyambutan pagi</h3><p>Disambut bunda di gerbang dan pembiasaan 5S: senyum, salam, sapa, sopan, santun.</p></div>
       <div class="day"><div class="ring"><div class="photo"><img src="assets/foto/kbit/harian-luar.jpg" alt=""></div><span class="time">07.30</span></div><h3>Happy Morning</h3><p>Aktivasi fisik pagi lewat senam dan permainan gerak.</p></div>
       <div class="day"><div class="ring"><div class="photo"><img src="assets/foto/kbit/harian-doa.jpg" alt=""></div><span class="time">08.00</span></div><h3>Pembukaan &amp; tahfidz</h3><p>Tahfidz, mengaji Prawafa, dan menulis jurnal harian.</p></div>
-      <div class="day"><div class="ring"><div class="photo"><img src="assets/foto/kbit/harian-makan.jpg" alt=""></div><span class="time">08.45</span></div><h3>Snack time</h3><p>Makan bekal bersama dengan adab: cuci tangan, berdoa, dan berbagi.</p></div>
-      <div class="day"><div class="ring"><div class="photo"><img src="assets/foto/kbit/harian-sentra.jpg" alt=""></div><span class="time">09.00</span></div><h3>Kegiatan inti</h3><p>Eksplorasi di sentra main sesuai tema pekan ini.</p></div>
+      <div class="day"><div class="ring"><div class="photo"><img src="assets/foto/kbit/harian-makan.jpg" alt=""></div><span class="time">08.45</span></div><h3>Snack time</h3><p>Makan snack bersama dengan adab: cuci tangan, berdoa, dan berbagi.</p></div>
+      <div class="day"><div class="ring"><div class="photo"><img src="assets/foto/kbit/harian-sentra.jpg" alt=""></div><span class="time">09.00</span></div><h3>Kegiatan inti</h3><p>Eksplorasi di sentra main sesuai topik bulan ini.</p></div>
       <div class="day"><div class="ring"><div class="photo"><img src="assets/foto/kbit/harian-cerita.jpg" alt=""></div><span class="time">10.15</span></div><h3>Penutup</h3><p>Recalling kegiatan hari ini, doa, dan salam sebelum pulang.</p></div>
     </div>
-    <p class="jumat-note"><b>Jumat, 07.30–09.30:</b> sarapan pagi bersama, bermain, majelis pagi, lalu penutup.</p>
+    <p class="jumat-note"><b>Jumat, 07.30–09.30:</b> sarapan bersama, majelis pagi, lalu penutup.</p>
   </div>
 </section>
 
@@ -676,16 +666,16 @@
     <div class="gal-grid" id="galGrid">
       <button class="gal" data-i="0"><img src="assets/foto/kbit/galeri-01.jpg" alt="Apresiasi & Pentas Seni" loading="lazy"><span>Apresiasi & Pentas Seni</span></button>
       <button class="gal" data-i="1"><img src="assets/foto/kbit/galeri-02.jpg" alt="Culture Fashion Show" loading="lazy"><span>Culture Fashion Show</span></button>
-      <button class="gal" data-i="2"><img src="assets/foto/kbit/galeri-03.jpg" alt="Kunjungan ke Kebun" loading="lazy"><span>Kunjungan ke Kebun</span></button>
+      <button class="gal" data-i="2"><img src="assets/foto/kbit/galeri-03.jpg" alt="Kunjungan ke Sawah" loading="lazy"><span>Kunjungan ke Sawah</span></button>
       <button class="gal" data-i="3"><img src="assets/foto/kbit/galeri-04.jpg" alt="Outbound" loading="lazy"><span>Outbound</span></button>
-      <button class="gal" data-i="4"><img src="assets/foto/kbit/galeri-05.jpg" alt="Lomba Sepeda Keseimbangan" loading="lazy"><span>Lomba Sepeda Keseimbangan</span></button>
-      <button class="gal" data-i="5"><img src="assets/foto/kbit/galeri-06.jpg" alt="Bermain Air" loading="lazy"><span>Bermain Air</span></button>
-      <button class="gal" data-i="6"><img src="assets/foto/kbit/galeri-07.jpg" alt="Peringatan HUT RI" loading="lazy"><span>Peringatan HUT RI</span></button>
-      <button class="gal" data-i="7"><img src="assets/foto/kbit/galeri-08.jpg" alt="Belajar di Alam Terbuka" loading="lazy"><span>Belajar di Alam Terbuka</span></button>
-      <button class="gal" data-i="8"><img src="assets/foto/kbit/galeri-09.jpg" alt="Olahraga Bersama" loading="lazy"><span>Olahraga Bersama</span></button>
+      <button class="gal" data-i="4"><img src="assets/foto/kbit/galeri-05.jpg" alt="Fun Gowes" loading="lazy"><span>Fun Gowes</span></button>
+      <button class="gal" data-i="5"><img src="assets/foto/kbit/galeri-06.jpg" alt="Berenang" loading="lazy"><span>Berenang</span></button>
+      <button class="gal" data-i="6"><img src="assets/foto/kbit/galeri-07.jpg" alt="Peringatan Hari Pramuka" loading="lazy"><span>Peringatan Hari Pramuka</span></button>
+      <button class="gal" data-i="7"><img src="assets/foto/kbit/galeri-08.jpg" alt="Read Aloud" loading="lazy"><span>Read Aloud</span></button>
+      <button class="gal" data-i="8"><img src="assets/foto/kbit/galeri-09.jpg" alt="Futsal Kids" loading="lazy"><span>Futsal Kids</span></button>
       <button class="gal" data-i="9"><img src="assets/foto/kbit/galeri-10.jpg" alt="Kebersamaan di Kelas" loading="lazy"><span>Kebersamaan di Kelas</span></button>
       <button class="gal" data-i="10"><img src="assets/foto/kbit/galeri-11.jpg" alt="Senam Pagi" loading="lazy"><span>Senam Pagi</span></button>
-      <button class="gal" data-i="11"><img src="assets/foto/kbit/galeri-12.jpg" alt="Acara Bersama Keluarga" loading="lazy"><span>Acara Bersama Keluarga</span></button>
+      <button class="gal" data-i="11"><img src="assets/foto/kbit/galeri-12.jpg" alt="Field Trip Taman Safari" loading="lazy"><span>Field Trip Taman Safari</span></button>
     </div>
   </div>
 </section>
@@ -709,13 +699,22 @@
 <section class="section faq" id="faq">
   <svg class="wave" style="top:-69px" viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="#E7EFEE" d="M0 36C160 66 320 66 480 40s320-30 480-4 320 30 480 0v34H0z"/></svg>
   <div class="container faq-grid">
-    <div class="faq-photo"><div class="outline"></div><div class="photo"><img src="assets/foto/kbit/faq.jpg" alt="Ananda dengan piala dan piagam"></div></div>
+    <div class="prestasi">
+      <span class="eyebrow">Prestasi</span>
+      <h3>Prestasi kami</h3>
+      <ol>
+        <li><span class="star"><svg class="ico"><use href="#i-star"/></svg></span><span><b>Juara 3</b>Membuat Cerita Bergambar</span></li>
+        <li><span class="star"><svg class="ico"><use href="#i-star"/></svg></span><span><b>Juara 1</b>Inovasi Pembelajaran 2025</span></li>
+        <li><span class="star"><svg class="ico"><use href="#i-star"/></svg></span><span><b>Juara 1</b>Inovasi Pembelajaran 2026</span></li>
+        <li><span class="star"><svg class="ico"><use href="#i-star"/></svg></span><span><b>Juara 1</b>Kepala Sekolah Berprestasi 2026</span></li>
+      </ol>
+    </div>
     <div>
       <span class="eyebrow">FAQ</span>
       <h2 class="h2">Pertanyaan yang sering diajukan</h2>
       <div class="acc" id="acc">
         <div class="acc-item open"><button class="acc-q">Berapa usia untuk mendaftar?<span class="chev"><svg class="ico"><use href="#i-down"/></svg></span></button><div class="acc-a"><p>Kelas Junior untuk usia 2–3 tahun dan Kelas Senior untuk 3–4 tahun, dihitung per 1 Juli 2027.</p></div></div>
-        <div class="acc-item"><button class="acc-q">Jam berapa kegiatan belajarnya?<span class="chev"><svg class="ico"><use href="#i-down"/></svg></span></button><div class="acc-a"><p>Senin–Kamis pukul 07.00–10.45 WIB, diawali penyambutan pagi dan ditutup recalling, doa, dan salam. Jumat pukul 07.30–09.30 WIB dengan sarapan pagi dan majelis pagi.</p></div></div>
+        <div class="acc-item"><button class="acc-q">Jam berapa kegiatan belajarnya?<span class="chev"><svg class="ico"><use href="#i-down"/></svg></span></button><div class="acc-a"><p>Senin–Kamis pukul 07.30–10.30 WIB, diawali penyambutan pagi dan ditutup recalling, doa, dan salam. Jumat pukul 07.30–09.30 WIB dengan sarapan pagi dan majelis pagi.</p></div></div>
         <div class="acc-item"><button class="acc-q">Bolehkah orang tua menunggu di sekolah?<span class="chev"><svg class="ico"><use href="#i-down"/></svg></span></button><div class="acc-a"><p>Boleh, terutama selama dua minggu masa adaptasi. Setelah itu bunda mendampingi anak bertahap agar mandiri.</p></div></div>
         <div class="acc-item"><button class="acc-q">Bagaimana alur pendaftarannya?<span class="chev"><svg class="ico"><use href="#i-down"/></svg></span></button><div class="acc-a"><p>Isi formulir pendaftaran online, lalu konfirmasi ke panitia SPMB lewat WhatsApp. Tahap prioritas 30 Nov–6 Des 2026 (interview dan pemberkasan), tahap inden 14–31 Des 2026, dan tahap reguler Januari–Juli 2027.</p></div></div>
       </div>
@@ -736,11 +735,11 @@
       <div class="timeline">
         <h3>Jadwal SPMB</h3>
         <ol class="tl">
-          <li><span class="date">30 Nov – 6 Des 2026</span><b>Tahap prioritas</b><span>Interview dan pemberkasan.</span></li>
-          <li><span class="date">14 – 31 Des 2026</span><b>Tahap inden</b><span>Daftar ulang 1–10 Januari 2027.</span></li>
-          <li><span class="date">Januari – Juli 2027</span><b>Tahap reguler</b><span>Pengukuran seragam mulai Januari 2027.</span></li>
-          <li><span class="date">10 Juli 2027</span><b>Open class</b><span>Ananda mencoba suasana kelas.</span></li>
-          <li><span class="date">17 Juli 2027</span><b>Seminar parenting</b><span>Bekal Ayah dan Bunda menyambut tahun ajaran baru.</span></li>
+          <li><span class="date">30 Nov – 6 Des 2026</span><b>Tahap prioritas</b></li>
+          <li><span class="date">14 – 31 Des 2026</span><b>Tahap inden</b></li>
+          <li><span class="date">Januari – Juli 2027</span><b>Tahap reguler</b></li>
+          <li><span class="date">10 Juli 2027</span><b>Open class</b></li>
+          <li><span class="date">17 Juli 2027</span><b>Seminar parenting</b></li>
         </ol>
       </div>
     </div>
@@ -756,8 +755,10 @@
       <ol class="alur">
         <li><span class="n">1</span><div><h4>Isi formulir</h4><p>Sekitar 10 menit. Siapkan KK, akta kelahiran, dan KTP orang tua.</p></div></li>
         <li><span class="n">2</span><div><h4>Konfirmasi via WhatsApp</h4><p>Kabari panitia SPMB dengan satu ketukan setelah formulir terkirim.</p></div></li>
-        <li><span class="n">3</span><div><h4>Observasi &amp; wawancara</h4><p>Ananda dan orang tua bertemu bunda, sekitar 30 menit.</p></div></li>
-        <li><span class="n">4</span><div><h4>Daftar ulang</h4><p>Lengkapi berkas dan administrasi. Selamat bergabung!</p></div></li>
+        <li><span class="n">3</span><div><h4>Daftar ulang</h4><p>Pembayaran melalui virtual account.</p></div></li>
+        <li><span class="n">4</span><div><h4>Interview &amp; pemberkasan</h4><p>Pertemuan orang tua dengan sekolah dan penyerahan berkas persyaratan.</p></div></li>
+        <li><span class="n">5</span><div><h4>Layanan seragam</h4><p>Pengukuran seragam anak sesuai kebutuhan.</p></div></li>
+        <li><span class="n">6</span><div><h4>Fun Play Day</h4><p>Kesempatan sehari bermain di sekolah. Selamat bergabung!</p></div></li>
       </ol>
     </div>
 
@@ -791,9 +792,10 @@
         <h4>Ikuti kami</h4>
         <div class="soc-list">
           <a href="https://www.instagram.com/paudbicpasuruan/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#s-ig"/></svg></a>
-          <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#s-fb"/></svg></a>
-          <a href="#" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#s-yt"/></svg></a>
-          <a href="#" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#s-tt"/></svg></a>
+          <a href="https://www.threads.com/@paudbicpasuruan" target="_blank" rel="noopener" aria-label="Threads"><svg><use href="#s-th"/></svg></a>
+          <a href="https://www.facebook.com/people/KBIT-TKIT-BIC-Pasuruan/100064147509641/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#s-fb"/></svg></a>
+          <a href="https://www.youtube.com/@kb-tkitbicpasuruan3217" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#s-yt"/></svg></a>
+          <a href="https://www.tiktok.com/@kbitbicpasuruan" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#s-tt"/></svg></a>
           <a href="#" class="js-wa-ask" aria-label="WhatsApp"><svg><use href="#s-wa"/></svg></a>
         </div>
         <span class="soc-handle">@paudbicpasuruan</span>
